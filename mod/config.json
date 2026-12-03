@@ -1,0 +1,5 @@
+{
+  "idle_hunger_rate": 0.1,
+  "max_movement_penalty": 6.0,
+  "metabolic_curve": 3.0
+}
